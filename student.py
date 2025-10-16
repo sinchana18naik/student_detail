@@ -1,0 +1,6 @@
+name=str(input("enter your name"))
+usn=str(input("enter your usn:"))
+div=str(input("enter your division:"))
+print(f"STUDENT NAME IS :{name}")
+print(f"STUDENT USN IS :{usn}")
+print(f"student division is :{div}")
